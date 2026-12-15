@@ -10,6 +10,7 @@ var borrowerRouter = require('./routes/borrower');
 var opiskelijaRouter = require('./routes/opiskelija');
 var opintojaksoRouter = require('./routes/opintojakso');
 var arviointiRouter = require('./routes/arviointi');
+const userRouter = require('./routes/user');
 
 var app = express();
 
@@ -26,6 +27,7 @@ app.use('/borrower', borrowerRouter);
 app.use('/opiskelija', opiskelijaRouter);
 app.use('/opintojakso', opintojaksoRouter);
 app.use('/arviointi', arviointiRouter);
+app.use('/user', userRouter);
 
 
 module.exports = app;
